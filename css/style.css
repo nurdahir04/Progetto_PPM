@@ -1,16 +1,72 @@
+/* ==========================================
+   STILI HEADER COMPLETO
+   ========================================== */
 .site-header {
-
-    background-color: #da0000;
-    height: 60px;
-
-
     position: sticky;
     top: 0;
-
-
     z-index: 1000;
+    width: 100%;
 }
 
+.header-main {
+    background-color: #da0000; /* Il rosso originale */
+    height: 70px;
+}
+
+/* Stile Link Menu Principale */
+.main-nav {
+    display: flex;
+    gap: 20px;
+}
+
+.main-nav a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.main-nav a:hover {
+    text-decoration: underline;
+}
+
+/* Bottone Iscriviti Nero */
+.subscribe-btn {
+    background-color: black;
+    color: white;
+    border: 2px solid #b8860b; /* Bordino dorato */
+    border-radius: 20px;
+    padding: 5px 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Fascia Bianca Sottomenu */
+.header-subnav {
+    background-color: white;
+    border-bottom: 1px solid #ccc; /* Righetta grigia sotto */
+    height: 40px;
+    display: flex;
+    align-items: center;
+}
+
+.sub-nav {
+    display: flex;
+    gap: 15px;
+}
+
+.sub-nav a {
+    color: #555;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    border-right: 1px solid #ccc; /* Righetta divisoria tra i link */
+    padding-right: 15px;
+}
+
+.sub-nav a:last-child {
+    border-right: none; /* Toglie la righetta all'ultimo link */
+}
 .hero-story h2 {
     font-size: 34px; /* Un font bello grande per l'apertura */
     font-weight: bold;
