@@ -11,9 +11,13 @@
     z-index: 1000;
 }
 
-/* ==========================================
-   STRUTTURA GENERALE SEZIONE E INTESTAZIONE
-   ========================================== */
+.hero-story h2 {
+    font-size: 34px; /* Un font bello grande per l'apertura */
+    font-weight: bold;
+    line-height: 1.2;
+    color: #111;
+    margin: 0; /* Il Flexgap che avevamo messo a .main-story gestirà lo spazio con la foto! */
+}
 .category-block {
     margin-top: 40px;
     margin-bottom: 50px;
@@ -22,25 +26,39 @@
 .category-header {
     display: flex;
     align-items: baseline;
-    border-bottom: 2px solid #a6bddb;
     margin-bottom: 20px;
 }
 
 .category-header h2 {
-    color: #6baed6;
+    color: red;
     text-transform: uppercase;
     font-weight: bold;
     margin: 0;
 }
 
 .category-arrow {
-    color: #9e3d64;
+    color: red;
     font-size: 38px;
     font-weight: bold;
     line-height: 0.5;
     margin-left: 8px;
 }
+.category-endpage {
+    margin-top: 40px;
+    margin-bottom: 50px;
+}
+.category-endHeader {
+    display: flex;
+    align-items: baseline;
+    margin-bottom: 20px;
+}
 
+.category-endHeader h2 {
+    color: black;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin: 0;
+}
 /* ==========================================
    STILI DELLE NOTIZIE (FLEXBOX IN COLONNA)
    ========================================== */
