@@ -1,19 +1,37 @@
-/* ==========================================
-   STILI HEADER COMPLETO
-   ========================================== */
-.site-header {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    width: 100%;
-}
+
 
 .header-main {
-    background-color: #da0000; /* Il rosso originale */
+    background-color: #da0000;
     height: 70px;
 }
 
-/* Stile Link Menu Principale */
+.main-flex-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+
+
+.site-title a {
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-size: 32px;
+    font-family: Arial, sans-serif;
+    letter-spacing: -1px;
+    margin: 0;       
+    padding: 0;      
+    line-height: 1;  
+}
+
+
+.logo:hover {
+    color: white;
+    text-decoration: none;
+}
 .main-nav {
     display: flex;
     gap: 20px;
@@ -23,36 +41,59 @@
     color: white;
     font-weight: bold;
     text-decoration: none;
-    font-size: 16px;
 }
 
-.main-nav a:hover {
-    text-decoration: underline;
+.header-tools {
+    display: flex;
+    align-items: center;
+    gap: 15px;
 }
 
-/* Bottone Iscriviti Nero */
 .subscribe-btn {
     background-color: black;
     color: white;
-    border: 2px solid #b8860b; /* Bordino dorato */
+    border: 2px solid #b8860b;
     border-radius: 20px;
     padding: 5px 15px;
     font-weight: bold;
-    cursor: pointer;
 }
 
-/* Fascia Bianca Sottomenu */
+.profile-icon {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 2px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+
 .header-subnav {
     background-color: white;
-    border-bottom: 1px solid #ccc; /* Righetta grigia sotto */
     height: 40px;
+}
+
+
+.header-subnav .container {
+    border-left: 1px solid #d3d3d3;
+    border-right: 1px solid #d3d3d3;
+    border-bottom: 1px solid #d3d3d3;
+    height: 100%;
+}
+
+.subnav-flex-wrapper {
     display: flex;
     align-items: center;
+    justify-content: flex-start;
+    height: 100%;
 }
 
 .sub-nav {
     display: flex;
     gap: 15px;
+    padding-left: 0;
 }
 
 .sub-nav a {
@@ -60,19 +101,25 @@
     font-size: 13px;
     font-weight: bold;
     text-decoration: none;
-    border-right: 1px solid #ccc; /* Righetta divisoria tra i link */
+    border-right: 1px solid #ccc;
     padding-right: 15px;
+    white-space: nowrap;
 }
 
 .sub-nav a:last-child {
-    border-right: none; /* Toglie la righetta all'ultimo link */
+    border-right: none;
+}
+.header-subnav .container,
+main.container {
+    border-left: 1px solid #d3d3d3;
+    border-right: 1px solid #d3d3d3;
 }
 .hero-story h2 {
-    font-size: 34px; /* Un font bello grande per l'apertura */
+    font-size: 34px; 
     font-weight: bold;
     line-height: 1.2;
     color: #111;
-    margin: 0; /* Il Flexgap che avevamo messo a .main-story gestirà lo spazio con la foto! */
+    margin: 0; 
 }
 .category-block {
     margin-top: 40px;
@@ -115,49 +162,45 @@
     font-weight: bold;
     margin: 0;
 }
-/* ==========================================
-   STILI DELLE NOTIZIE (FLEXBOX IN COLONNA)
-   ========================================== */
 
-/* Applichiamo il Flexbox in colonna a TUTTI gli articoli */
+
+
 .main-story,
 .secondary-story {
     display: flex;
     flex-direction: column;
-    gap: 12px; /* Distanza fissa e perfetta tra foto e titolo */
+    gap: 12px; 
     margin-bottom: 30px;
 }
 
-/* Rimuoviamo il margine inferiore dalle immagini perché ci pensa il 'gap' */
+
 .main-story img,
 .secondary-story img {
     margin-bottom: 0;
-    width: 100%; /* Assicura che la foto occupi tutta la colonna */
+    width: 100%; 
 }
 
-/* Titoli H3 (Notizie Principali) */
+
 .main-story h3 {
     font-size: 22px;
     font-weight: bold;
     line-height: 1.4;
     color: #111;
-    margin: 0; /* Il gap gestisce lo spazio sopra */
+    margin: 0; 
 }
 
-/* Titoli H4 (Notizie Secondarie) */
+
 .secondary-story h4 {
     font-size: 16px;
     font-weight: bold;
     line-height: 1.3;
     color: #333;
-    margin: 0; /* Il gap gestisce lo spazio sopra */
+    margin: 0; 
 }
 
-/* ==========================================
-   STILI FOOTER NERO
-   ========================================== */
+
 .site-footer {
-    background-color: #111; /* Quasi nero */
+    background-color: #111; 
     color: white;
     padding: 40px 0;
     margin-top: 50px;
@@ -200,11 +243,44 @@
 .footer-links {
     color: #aaa;
     font-size: 13px;
-    line-height: 2; /* Dà respiro alle righe di link */
+    line-height: 2; 
 }
 
 .footer-links a {
     color: white;
     text-decoration: none;
     margin: 0 5px;
+}
+
+
+
+
+@media (max-width: 991px) {
+
+    
+    .header-subnav .container,
+    main.container {
+        border-left: none !important;
+        border-right: none !important;
+    }
+
+    
+    .header-subnav .container {
+        border-bottom: none !important;
+    }
+
+    
+    .header-subnav {
+        border-bottom: 1px solid #d3d3d3 !important;
+    }
+
+    
+    .sub-nav a {
+        border-right: none !important;
+        padding-right: 10px; 
+    }
+
+    .main-nav {
+        display: none !important;
+    }
 }
