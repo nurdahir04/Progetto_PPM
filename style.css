@@ -269,10 +269,15 @@ main.container {
         border-bottom: none !important;
     }
 
+    .subnav-flex-wrapper {
+        overflow-x: auto;
+        white-space: nowrap;
+    }
     
     .header-subnav {
         border-bottom: 1px solid #d3d3d3 !important;
     }
+
 
     
     .sub-nav a {
